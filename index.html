@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Parte Worlde</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:black;
+color:white;
+overflow-x:hidden;
+}
+
+/* étoiles */
+.stars{
+position:fixed;
+width:100%;
+height:100%;
+background:url("https://www.transparenttextures.com/patterns/stardust.png");
+animation:moveStars 60s linear infinite;
+z-index:-1;
+}
+
+@keyframes moveStars{
+from{background-position:0 0;}
+to{background-position:10000px 5000px;}
+}
+
+/* menu en haut gauche */
+nav{
+position:fixed;
+top:20px;
+left:20px;
+}
+
+/* texte menu néon */
+nav a{
+display:block;
+margin:10px 0;
+text-decoration:none;
+color:#00ccff;
+font-weight:bold;
+font-size:20px;
+
+text-shadow:
+0 0 5px #00ccff,
+0 0 10px #00ccff,
+0 0 20px #00ccff;
+}
+
+/* sections */
+section{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+/* titre néon */
+h1{
+font-size:70px;
+color:#00ccff;
+
+text-shadow:
+0 0 5px #00ccff,
+0 0 10px #00ccff,
+0 0 20px #00ccff,
+0 0 40px #00ccff;
+}
+
+/* bouton discord */
+.discord{
+margin-top:20px;
+padding:15px 35px;
+background:#00ccff;
+color:black;
+text-decoration:none;
+font-weight:bold;
+border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<nav>
+<a href="#accueil">Accueil</a>
+<a href="#discord">Discord</a>
+<a href="#colaboration">Colaboration</a>
+</nav>
+
+<section id="accueil">
+<h1>Parte Worlde</h1>
+<p>Bienvenue sur le site web du serveurs parte worlde fait part djamel et un serveurs
+pour reunir du monde en but de faire grandir des serveurs petit donner de la force en pub 
+le serveurs . </p>
+</section>
+
+<section id="discord">
+<h1>Discord</h1>
+<a class="discord" href="https://discord.gg/TONLIEN">Rejoindre</a>
+</section>
+
+<section id="module">
+<h1>Partenariat</h1>
+<p>tout partenariat se font sur les discord</p>
+</section>
+
+</body>
+</html>
